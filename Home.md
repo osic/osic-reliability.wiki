@@ -1,4 +1,4 @@
 Welcome to the osic-reliability wiki!
 
-
-* [[Similar Projects]]
+Similar Projects:
+* [[Cloud99]]
