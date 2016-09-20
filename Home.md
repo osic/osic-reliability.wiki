@@ -7,6 +7,11 @@ Similar Projects:
 
 * Discovery
   * What is out there
+     1. Mirantis HA tests: `https://github.com/Mirantis/openstack-ha-tests` - Very basic. Not active dev
+     2. OpenStack Brownbeat: `https://github.com/openstack/browbeat` - Actively supported. Not specific for chaos
+     3. Chaos Lemur: `https://github.com/strepsirrhini-army/chaos-lemur` - Very basic. No active dev
+     4. Cloud99: `https://github.com/cisco-oss-eng/Cloud99/` - Expandable. No active dev
+
   * Make a list with tech info and what that tool is doing (what is reliability to those creators)
   * Can we use one of them
 * Monitoring
