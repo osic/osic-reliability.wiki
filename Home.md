@@ -23,6 +23,9 @@ Similar Projects:
   * How/What are the runners that are collecting data (see above)
   * How do display and retain the data.
     * [Grafana](http://grafana.org/)
+  * Other tools to explore:
+    * [snap](http://snap-telemetry.io/)
+    * [shinken](http://www.shinken-monitoring.org/)
 * Failure Scenarios
   * Talk to operators – what is reliability
   * Talk to Ops/Melvin - what is reliability
