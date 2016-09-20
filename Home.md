@@ -16,8 +16,13 @@ Similar Projects:
   * Can we use one of them
 * Monitoring
   * How is Denise’s team using/collecting data
-  * How/What are the runners that are collecting data
+    * [InfluxDB](https://www.influxdata.com/time-series-platform/influxdb/)
+    * [Kapacitor](https://www.influxdata.com/time-series-platform/kapacitor/)
+    * [telegraf](https://github.com/influxdata/telegraf)
+    * [MaaS](https://github.com/rcbops/rpc-openstack/tree/master/maas)
+  * How/What are the runners that are collecting data (see above)
   * How do display and retain the data.
+    * [Grafana](http://grafana.org/)
 * Failure Scenarios
   * Talk to operators – what is reliability
   * Talk to Ops/Melvin - what is reliability
