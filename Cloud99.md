@@ -2,4 +2,4 @@
 
 [Vancouver Talk](https://www.youtube.com/watch?v=uEUvkq_B6ZA)
 
-[Installing Cloud99]
+[[Installing Cloud99]]
