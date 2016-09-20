@@ -18,6 +18,7 @@ Similar Projects:
   * Talk to Ops/Melvin - what is reliability
   * Combine list of tests used on tools we looked at and the interviews/surveys
   * Select which tests we want to use as R0
+  * [[List of Failures]]
 * Reporting/Results
   * How do we compare?
   * How do display and retain the data.
