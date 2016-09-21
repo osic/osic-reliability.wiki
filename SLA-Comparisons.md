@@ -22,6 +22,6 @@ It appears that control plane uptime is a very infrequently mentioned part of mo
 * [Rackspace SLA] (https://www.rackspace.com/information/legal/cloud/sla)
   * API errors are defined as those that return a 5xx error, or no response because the API is not available
   * Monthly availability defined as "1 – (total API Errors)/(total Valid API Requests)."
-  * Control plan SLA guarantees 99.9% uptime
+  * Control plane SLA guarantees 99.9% uptime
 
   
