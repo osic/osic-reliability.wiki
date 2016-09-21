@@ -38,3 +38,6 @@ Similar Projects:
     2. Hardware KPIs
     3. Network KPIs
   * How do display and retain the data.
+    1. Realtime analysis and exploration.
+    2. Incident response and analysis.
+    3. Storyboard
