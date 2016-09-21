@@ -34,4 +34,7 @@ Similar Projects:
   * [[List of Failures]]
 * Reporting/Results
   * How do we compare?
+    1. Cloud Services KPIs
+    2. Hardware KPIs
+    3. Network KPIs
   * How do display and retain the data.
