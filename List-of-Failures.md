@@ -24,3 +24,4 @@
 * firewall failures
   * ports closed
 * Emulate MySQL deadlock
+* Load balancer failure
