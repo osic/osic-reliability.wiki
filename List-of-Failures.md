@@ -23,4 +23,4 @@
   * syncing, especially Keystone
 * firewall failures
   * ports closed
-
+* Emulate MySQL deadlock
