@@ -11,6 +11,8 @@ Similar Projects:
      2. [OpenStack Browbeat](https://github.com/openstack/browbeat): Actively supported. Not specific for chaos
      3. [Chaos Lemur](https://github.com/strepsirrhini-army/chaos-lemur): Very basic. No active dev
      4. [Cloud99](https://github.com/cisco-oss-eng/Cloud99/): Expandable. No active dev
+     5. [Chaos Monkey] (https://github.com/Netflix/SimianArmy): Actively supported. AWS specific
+     6. [DiRT] Googles initiative. Its a disaster recovery tool which is not aligned to what we are looking for.
 
   * Make a list with tech info and what that tool is doing (what is reliability to those creators)
   * Can we use one of them
