@@ -29,22 +29,22 @@ Examples:
 *Node-oriented* commands perform specified action on node specified by FQDN
 or set of service's nodes:
 
-  <action> [random|one|single|<fqdn>] node[s] [with <service> service]
+    <action> [random|one|single|<fqdn>] node[s] [with <service> service]
 
-  where:
-    action is one of:
-      connect - Connect nodes to <network_name> network
-      disconnect - Disconnect nodes from <network_name> network
-      oom - Fill all node's RAM
-      poweroff - Power off all nodes abruptly
-      poweron - Power on all nodes abruptly
-      reboot - Reboot all nodes gracefully
-      reset - Reset (cold restart) all nodes
-    service is one of supported by driver:
-      fuel: glance-api, heat-api, heat-engine, keystone, memcached, mysql,
-            neutron-l3-agent, neutron-openvswitch-agent, nova-api,
-            nova-compute, nova-scheduler, rabbitmq
-      devstack: keystone
+    where:
+      action is one of:
+        connect - Connect nodes to <network_name> network
+        disconnect - Disconnect nodes from <network_name> network
+        oom - Fill all node's RAM
+        poweroff - Power off all nodes abruptly
+        poweron - Power on all nodes abruptly
+        reboot - Reboot all nodes gracefully
+        reset - Reset (cold restart) all nodes
+      service is one of supported by driver:
+        fuel: glance-api, heat-api, heat-engine, keystone, memcached, mysql,
+              neutron-l3-agent, neutron-openvswitch-agent, nova-api,
+              nova-compute, nova-scheduler, rabbitmq
+        devstack: keystone
 
 Examples:
     * "Reboot one node with mysql" - reboots one random node with MySQL.
@@ -53,18 +53,18 @@ Examples:
 *Network-oriented* commands are subset of node-oriented and perform network
 management operation on selected nodes:
 
-`  [connect|disconnect] <network> network on [random|one|single|<fqdn>] node[s]`
-    `[with <service> service]`
+  [connect|disconnect] <network> network on [random|one|single|<fqdn>] node[s]
+    [with <service> service]
 
-`  where:`
-    `network is one of supported by driver:`
-      `fuel: management, private, public, storage`
-      `devstack: all-in-one`
-    `service is one of supported by driver:`
-      `fuel: glance-api, heat-api, heat-engine, keystone, memcached, mysql,`
-            `neutron-l3-agent, neutron-openvswitch-agent, nova-api,`
-            `nova-compute, nova-scheduler, rabbitmq`
-      `devstack: keystone`
+  where:
+    network is one of supported by driver:
+      fuel: management, private, public, storage
+      devstack: all-in-one
+    service is one of supported by driver:
+      fuel: glance-api, heat-api, heat-engine, keystone, memcached, mysql,
+            neutron-l3-agent, neutron-openvswitch-agent, nova-api,
+            nova-compute, nova-scheduler, rabbitmq
+      devstack: keystone
 
 Examples:
     * "Disconnect management network on nodes with rabbitmq service" - shuts
