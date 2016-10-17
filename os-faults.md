@@ -56,7 +56,7 @@ management operation on selected nodes:
   [connect|disconnect] <network> network on [random|one|single|<fqdn>] node[s]
     [with <service> service]
 
-  where:
+    where:
       network is one of supported by driver:
         fuel: management, private, public, storage
         devstack: all-in-one
