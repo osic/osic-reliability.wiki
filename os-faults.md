@@ -3,23 +3,23 @@ OS_Faults performs destructive actions inside an OpenStack cloud. It provides an
 *Service-oriented* commands perform specified action against service on
 all, on one random node or on the node specified by FQDN:
 
-  <action> <service> service [on (random|one|single|<fqdn> node[s])]
+`  <action> <service> service [on (random|one|single|<fqdn> node[s])]`
 
-  where:
-    action is one of:
-      freeze - Pause service execution
-      kill - Terminate Service abruptly on all nodes or on particular subset
-      plug - Plug Service into network on all nodes or on particular subset
-      restart - Restart Service on all nodes or on particular subset
-      start - Start Service on all nodes or on particular subset
-      terminate - Terminate Service gracefully on all nodes or on particular subset
-      unfreeze - Resume service execution
-      unplug - Unplug Service out of network on all nodes or on particular subset
-    service is one of supported by driver:
-      fuel: glance-api, heat-api, heat-engine, keystone, memcached, mysql,
-            neutron-l3-agent, neutron-openvswitch-agent, nova-api,
-            nova-compute, nova-scheduler, rabbitmq
-      devstack: keystone
+`  where:`
+    `action is one of:`
+      `freeze - Pause service execution`
+      `kill - Terminate Service abruptly on all nodes or on particular subset`
+      `plug - Plug Service into network on all nodes or on particular subset`
+      `restart - Restart Service on all nodes or on particular subset`
+      `start - Start Service on all nodes or on particular subset`
+      `terminate - Terminate Service gracefully on all nodes or on particular subset`
+      `unfreeze - Resume service execution`
+      `unplug - Unplug Service out of network on all nodes or on particular subset`
+    `service is one of supported by driver:`
+      `fuel: glance-api, heat-api, heat-engine, keystone, memcached, mysql,`
+            `neutron-l3-agent, neutron-openvswitch-agent, nova-api,`
+            `nova-compute, nova-scheduler, rabbitmq`
+      `devstack: keystone`
 
 Examples:
     * "Restart Keystone service" - restarts Keystone service on all nodes.
@@ -53,18 +53,18 @@ Examples:
 *Network-oriented* commands are subset of node-oriented and perform network
 management operation on selected nodes:
 
-  [connect|disconnect] <network> network on [random|one|single|<fqdn>] node[s]
-    [with <service> service]
+`  [connect|disconnect] <network> network on [random|one|single|<fqdn>] node[s]`
+    `[with <service> service]`
 
-  where:
-    network is one of supported by driver:
-      fuel: management, private, public, storage
-      devstack: all-in-one
-    service is one of supported by driver:
-      fuel: glance-api, heat-api, heat-engine, keystone, memcached, mysql,
-            neutron-l3-agent, neutron-openvswitch-agent, nova-api,
-            nova-compute, nova-scheduler, rabbitmq
-      devstack: keystone
+`  where:`
+    `network is one of supported by driver:`
+      `fuel: management, private, public, storage`
+      `devstack: all-in-one`
+    `service is one of supported by driver:`
+      `fuel: glance-api, heat-api, heat-engine, keystone, memcached, mysql,`
+            `neutron-l3-agent, neutron-openvswitch-agent, nova-api,`
+            `nova-compute, nova-scheduler, rabbitmq`
+      `devstack: keystone`
 
 Examples:
     * "Disconnect management network on nodes with rabbitmq service" - shuts
