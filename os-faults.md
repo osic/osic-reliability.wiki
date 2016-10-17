@@ -5,21 +5,21 @@ all, on one random node or on the node specified by FQDN:
 
     <action> <service> service [on (random|one|single|<fqdn> node[s])]
 
-`    where:`
-      `action is one of:`
-        `freeze - Pause service execution`
-        `kill - Terminate Service abruptly on all nodes or on particular subset`
-        `plug - Plug Service into network on all nodes or on particular subset`
-        `restart - Restart Service on all nodes or on particular subset`
-        `start - Start Service on all nodes or on particular subset`
-        `terminate - Terminate Service gracefully on all nodes or on particular subset`
-        `unfreeze - Resume service execution`
-        `unplug - Unplug Service out of network on all nodes or on particular subset`
-      `service is one of supported by driver:`
-        `fuel: glance-api, heat-api, heat-engine, keystone, memcached, mysql,`
-              `neutron-l3-agent, neutron-openvswitch-agent, nova-api,`
-              `nova-compute, nova-scheduler, rabbitmq`
-        `devstack: keystone`
+    where:
+      action is one of:
+        freeze - Pause service execution
+        kill - Terminate Service abruptly on all nodes or on particular subset
+        plug - Plug Service into network on all nodes or on particular subset
+        restart - Restart Service on all nodes or on particular subset
+        start - Start Service on all nodes or on particular subset
+        terminate - Terminate Service gracefully on all nodes or on particular subset
+        unfreeze - Resume service execution
+        unplug - Unplug Service out of network on all nodes or on particular subset
+      service is one of supported by driver:
+        fuel: glance-api, heat-api, heat-engine, keystone, memcached, mysql,
+              neutron-l3-agent, neutron-openvswitch-agent, nova-api,
+              nova-compute, nova-scheduler, rabbitmq
+        devstack: keystone
 
 Examples:
     * "Restart Keystone service" - restarts Keystone service on all nodes.
