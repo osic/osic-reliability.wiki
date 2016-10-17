@@ -57,14 +57,14 @@ management operation on selected nodes:
     [with <service> service]
 
   where:
-    network is one of supported by driver:
-      fuel: management, private, public, storage
-      devstack: all-in-one
-    service is one of supported by driver:
-      fuel: glance-api, heat-api, heat-engine, keystone, memcached, mysql,
-            neutron-l3-agent, neutron-openvswitch-agent, nova-api,
-            nova-compute, nova-scheduler, rabbitmq
-      devstack: keystone
+      network is one of supported by driver:
+        fuel: management, private, public, storage
+        devstack: all-in-one
+      service is one of supported by driver:
+        fuel: glance-api, heat-api, heat-engine, keystone, memcached, mysql,
+              neutron-l3-agent, neutron-openvswitch-agent, nova-api,
+              nova-compute, nova-scheduler, rabbitmq
+        devstack: keystone
 
 Examples:
     * "Disconnect management network on nodes with rabbitmq service" - shuts
