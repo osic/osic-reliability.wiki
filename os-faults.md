@@ -53,8 +53,8 @@ Examples:
 *Network-oriented* commands are subset of node-oriented and perform network
 management operation on selected nodes:
 
-  [connect|disconnect] <network> network on [random|one|single|<fqdn>] node[s]
-    [with <service> service]
+    [connect|disconnect] <network> network on [random|one|single|<fqdn>] node[s]
+      [with <service> service]
 
     where:
       network is one of supported by driver:
