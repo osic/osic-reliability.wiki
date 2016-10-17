@@ -1,5 +1,7 @@
 OS_Faults performs destructive actions inside an OpenStack cloud. It provides an abstraction layer over different types of cloud deployments. The actions are implemented as drivers (e.g. DevStack driver, Fuel driver, Libvirt driver, IPMI driver).
 
+[Analysis of disruptors supported](https://docs.google.com/spreadsheets/d/1enzIxnpMI3meq-eW9HfDgbMbI8rzFE2NqRolPZgs1sM/edit#gid=0)
+
 *Service-oriented* commands perform specified action against service on
 all, on one random node or on the node specified by FQDN:
 
