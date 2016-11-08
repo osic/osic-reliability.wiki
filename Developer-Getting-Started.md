@@ -48,3 +48,7 @@ Rally config (per mrhillsman)
 You need to install rally onto the lab machine.  
 
     wget -q -O- https://raw.githubusercontent.com/openstack/rally/master/install_rally.sh | bash
+
+And set up the rally database:
+
+    rally-manage db recreate
