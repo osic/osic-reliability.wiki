@@ -1,0 +1,29 @@
+
+The development machines are:
+
+Lab4 (Assigned to Chris): 
+
+    ssh -i /home/<username>/.ssh/osic_reliability root@8.44.40.67 -p22224 -D9999 
+
+Lab6 (Assigned to Turvey): 
+
+    ssh -i /home/<username>/.ssh/osic_reliability root@8.44.40.67 -p22226 -D9999 
+
+Lab7 (Assigned to Dani and JP): 
+
+    ssh -i /home/<username>/.ssh/osic_reliability root@8.44.40.67 -p22227 -D9999 
+
+Lab8 (Assigned to Sumant): 
+
+    ssh -i /home/<username>/.ssh/osic_reliability root@8.44.40.67 -p22228 -D9999 
+
+
+If you do not have the osic_reliability ssh key, contact one of the other team members to get it.
+
+The command above will log you onto the appropriate jump box.  The jump box is really only used for getting to the other machines.  Next, you will want to connect to the lab machine.  To do so execute:
+
+    ssh lab
+
+
+
+
