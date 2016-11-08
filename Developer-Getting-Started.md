@@ -25,5 +25,24 @@ The command above will log you onto the appropriate jump box.  The jump box is r
     ssh lab
 
 
+Rally config (per mrhillsman)
+
+    {
+        "admin": {
+            "password": "openstack",
+            "project_domain_name": "Default",
+            "tenant_name": "admin",
+            "user_domain_name": "Default",
+            "username": "admin"
+        },
+        "auth_url": "http://172.29.236.100:5000/v3",
+        "endpoint": null,
+        "endpoint_type": "internal",
+        "https_cacert": "",
+        "https_insecure": false,
+        "region_name": "",
+        "type": "ExistingCloud"
+    }
+
 
 
