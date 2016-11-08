@@ -1,1 +1,0 @@
-See https://docs.google.com/a/intel.com/document/d/1YHQqKfZhN9mUQGdVTgkxsnumuaRfQ0yqWFk5Zf5ZaLg/edit?usp=sharing 
